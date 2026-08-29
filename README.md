@@ -1,4 +1,3 @@
-```
 # Gotham
 
 Gotham is a local HTTP proxy tool that intercepts HTTP traffic from browsers or other clients and converts captured requests (URL, headers, method, body, etc.) into executable code snippets in your target programming language (cURL, Python, Go, Rust).
@@ -123,5 +122,3 @@ The compiled executable will be generated at target/release/gotham.
 ## License
 
 MIT License
-
-```
