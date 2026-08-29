@@ -13,7 +13,7 @@ Gotham is a local HTTP proxy tool that intercepts HTTP traffic from browsers or 
 ---
 
 ## Directory Structure
-
+```
 gotham
  |
  +---- Cargo.toml
@@ -40,6 +40,7 @@ gotham
                |
                +---- output.rs          (File writing handler)
 
+```
 ---
 
 ## Prerequisites
